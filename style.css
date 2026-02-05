@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:  #13c998f5;
+    display: flex;
+    justify-content: center;
+} 
+.formulario {
+    width: 260px;
+    background: #8ba093;
+    padding: 15px;
+    border: 1px solid #251515;
+}
+label {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+}
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 4px;
+    margin-top: 3px;
+    box-sizing: border-box;
+}
+.radio {
+    margin-top: 8px;
+}
+.radio label {
+    display: block;
+    font-size: 14px;
+}
+.botones {
+    margin-top: 10px;
+}
+button {
+    padding: 20px;
+    margin-left: 80px;
+}
